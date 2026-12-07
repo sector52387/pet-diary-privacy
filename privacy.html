@@ -167,7 +167,7 @@
     <div class="container">
         <div class="header">
             <h1>🐾 プライバシーポリシー / Privacy Policy</h1>
-            <p class="last-updated">最終更新日 / Last Updated: 2026年10月27日 / October 27, 2026</p>
+            <p class="last-updated">最終更新日 / Last Updated: 2026年12月7日 / December 7, 2026</p>
         </div>
         
         <div class="language-toggle">
@@ -201,10 +201,12 @@
                     <li>Firebase Crashlytics（不具合調査）：クラッシュやエラーの情報、スタックトレース、発生時のアプリの状態・端末情報、インストール単位の識別子等の診断情報</li>
                 </ul>
                 <p>取得される情報は、サービスの仕様、端末の設定、同意の状態等によって異なります。</p>
+                <p>iOS版では、広告識別子（IDFA）は、App Tracking Transparency（トラッキングの許可）で許可した場合に限り、Google AdMobが利用します。iOS版のGoogle Analytics for Firebaseは、広告識別子（IDFA）を収集しない設定にしています。</p>
                 
                 <h4>購入に関する情報</h4>
                 <ul>
-                    <li>有料機能の商品情報の照会、購入、購入の復元のためにGoogle Playと通信し、商品識別子や購入状態等の情報を取り扱います</li>
+                    <li>有料機能の商品情報の照会、購入、購入の復元のために、Android版ではGoogle Play、iOS版ではApp Store（Apple）と通信し、商品識別子や購入状態等の情報を取り扱います</li>
+                    <li>支払い方法やアカウントの情報は、Google PlayまたはApple（App Store）が取り扱い、本アプリは受け取りません</li>
                 </ul>
             </div>
             
@@ -241,6 +243,7 @@
                 <ul>
                     <li>本アプリ独自のクラウド同期機能は提供していません</li>
                     <li>Androidのバックアップ機能が有効なため、端末・OS・ユーザー設定等の条件により、アプリのデータベース、設定、ファイルがOSのクラウドバックアップや端末間移行の対象になる場合があります</li>
+                    <li>iOS版では、端末・OS・ユーザー設定等の条件により、アプリのデータベース、設定、ファイルがiCloudバックアップ、パソコンへのバックアップ、端末間移行の対象になる場合があります</li>
                     <li>OSのバックアップや復元の範囲・動作は、端末やOSの仕様・設定に従います</li>
                 </ul>
             </div>
@@ -251,11 +254,18 @@
                 
                 <h4>Googleの広告・分析・診断・購入サービス</h4>
                 <ul>
-                    <li>広告配信にGoogle AdMob、利用分析にGoogle Analytics for Firebase、不具合調査にFirebase Crashlytics、有料機能の購入・復元等にGoogle Playを使用しています</li>
+                    <li>広告配信にGoogle AdMob、利用分析にGoogle Analytics for Firebase、不具合調査にFirebase Crashlytics、有料機能の購入・復元等にAndroid版ではGoogle Play、iOS版ではApp Store（Apple）を使用しています</li>
                     <li>Google AnalyticsとAdMobを連携しており、AnalyticsのデータがAdMobで利用され、AdMobの広告収益データ等がAnalyticsで利用される場合があります。この連携によるデータ利用は、Analyticsの「Googleのプロダクトとサービス」へのデータ共有設定とは別に行われます</li>
                     <li>各サービスでの情報の取り扱いは、Googleのプライバシーポリシーおよび各サービスの説明に従います</li>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
                     <li>各サービスの説明：<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">AdMob</a> / <a href="https://support.google.com/analytics/answer/11582702" target="_blank" rel="noopener noreferrer">Analytics</a> / <a href="https://firebase.google.com/docs/android/play-data-disclosure#crashlytics" target="_blank" rel="noopener noreferrer">Crashlytics</a> / <a href="https://support.google.com/firebase/answer/6387949?hl=ja" target="_blank" rel="noopener noreferrer">AdMobとFirebaseの連携</a></li>
+                    <li>iOS版の説明：<a href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">AdMob（iOS）</a> / <a href="https://firebase.google.com/docs/ios/app-store-data-collection" target="_blank" rel="noopener noreferrer">Firebase（iOS）</a></li>
+                </ul>
+
+                <h4>Apple（iOS版の購入）</h4>
+                <ul>
+                    <li>iOS版の有料機能の購入・復元はApp Storeを通じて行われ、Appleのプライバシーポリシーに従って取り扱われます</li>
+                    <li><a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple プライバシーポリシー</a></li>
                 </ul>
                 
                 <h4>ユーザーによる共有・OSのバックアップ</h4>
@@ -282,6 +292,8 @@
                 <h3>6. ユーザーの権利</h3>
                 <h4>Android版1.2.5についての追記</h4>
                 <p>Android版1.2.5では、利用分析と不具合情報の送信は初期状態で無効です。設定からそれぞれ選択でき、広告の同意設定とは別に管理されます。不具合レポートは自動送信せず、次回以降の起動時に送信許可を確認して未送信レポートの送信を要求します。1.2.4以前には、この選択機能はありません。</p>
+                <h4>iOS版1.0についての追記</h4>
+                <p>iOS版でも、利用分析と不具合情報の送信は初期状態で無効で、設定からそれぞれ選択できます。広告の同意設定とは別に管理されます。</p>
                 <p>ペットを削除すると関連日記も削除対象になります。日記を削除すると、他の日記で使われていないアプリ内の写真・動画コピーも整理します。端末ギャラリーの原本、書き出したコピー、OSバックアップ、外部サービスへ送信済みの記録は、この操作では削除しません。途中で完了しなかった整理は、後で再試行する場合があります。</p>
 
                 
@@ -295,6 +307,7 @@
                 <h4>広告の設定と同意</h4>
                 <ul>
                     <li>Androidの設定から広告IDのリセット・削除等を行えます。利用できる項目や操作方法は端末・OSのバージョンによって異なります</li>
+                    <li>iOS版では、広告に関する説明のあとに、Appleの「トラッキングの許可」を求める場合があります。許可しなくても、本アプリのすべての機能を利用できます。許可の状態は、iOSの「設定」＞「プライバシーとセキュリティ」＞「トラッキング」からいつでも変更できます</li>
                     <li>広告に関する同意の確認にはGoogleのUser Messaging Platform（UMP）を使用し、広告をリクエストできるかを判断します</li>
                     <li>広告の同意や広告IDの設定は、Firebase Crashlyticsの収集停止設定とは別です。本アプリでは、広告に関する選択に連動してCrashlyticsの収集を停止する仕組みは設けていません。Analyticsの情報の取り扱いは、サービスの設定や同意状態に応じて異なります</li>
                 </ul>
@@ -343,10 +356,12 @@
                     <li>Firebase Crashlytics (troubleshooting): diagnostic information such as crashes and errors, stack traces, app state and device information at the time of an incident, and per-installation identifiers</li>
                 </ul>
                 <p>The information collected varies depending on service specifications, device settings, consent status and other factors.</p>
+                <p>On iOS, the advertising identifier (IDFA) is used by Google AdMob only if you allow tracking through App Tracking Transparency. On iOS, Google Analytics for Firebase is configured not to collect the IDFA.</p>
                 
                 <h4>Purchase Information</h4>
                 <ul>
-                    <li>The App communicates with Google Play to query paid product information, make purchases and restore purchases, and handles information such as product identifiers and purchase status</li>
+                    <li>The App communicates with Google Play (Android) or the App Store (Apple, iOS) to query paid product information, make purchases and restore purchases, and handles information such as product identifiers and purchase status</li>
+                    <li>Payment method and account information is handled by Google Play or Apple (App Store); the App does not receive it</li>
                 </ul>
             </div>
             
@@ -383,6 +398,7 @@
                 <ul>
                     <li>The App does not provide its own cloud sync functionality</li>
                     <li>Android backup is enabled, so the App's databases, settings and files may be included in OS cloud backups or device-to-device transfers, depending on the device, OS, user settings and other conditions</li>
+                    <li>On iOS, the App's databases, settings and files may be included in iCloud Backup, computer backups or device-to-device transfers, depending on the device, OS, user settings and other conditions</li>
                     <li>The scope and operation of OS backup and restoration depend on the device and OS specifications and settings</li>
                 </ul>
             </div>
@@ -393,11 +409,18 @@
                 
                 <h4>Google Advertising, Analytics, Diagnostic and Purchase Services</h4>
                 <ul>
-                    <li>We use Google AdMob for advertising, Google Analytics for Firebase for usage analytics, Firebase Crashlytics for troubleshooting, and Google Play for paid purchases, restoration and related functions</li>
+                    <li>We use Google AdMob for advertising, Google Analytics for Firebase for usage analytics, Firebase Crashlytics for troubleshooting, and Google Play (Android) or the App Store (Apple, iOS) for paid purchases, restoration and related functions</li>
                     <li>Google Analytics and AdMob are linked. Analytics data is available for use in AdMob, and AdMob ad-revenue data and related information may be used in Analytics. Data use through this link operates separately from the Analytics data-sharing setting for "Google products and services"</li>
                     <li>These services handle information under Google's Privacy Policy and their respective service documentation</li>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
                     <li>Service documentation: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener noreferrer">AdMob</a> / <a href="https://support.google.com/analytics/answer/11582702" target="_blank" rel="noopener noreferrer">Analytics</a> / <a href="https://firebase.google.com/docs/android/play-data-disclosure#crashlytics" target="_blank" rel="noopener noreferrer">Crashlytics</a> / <a href="https://support.google.com/firebase/answer/6387949?hl=en" target="_blank" rel="noopener noreferrer">AdMob and Firebase linking</a></li>
+                    <li>iOS documentation: <a href="https://developers.google.com/admob/ios/privacy/data-disclosure" target="_blank" rel="noopener noreferrer">AdMob (iOS)</a> / <a href="https://firebase.google.com/docs/ios/app-store-data-collection" target="_blank" rel="noopener noreferrer">Firebase (iOS)</a></li>
+                </ul>
+
+                <h4>Apple (iOS Purchases)</h4>
+                <ul>
+                    <li>Purchases and restoration of paid features on iOS are processed through the App Store and handled under Apple's Privacy Policy</li>
+                    <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></li>
                 </ul>
                 
                 <h4>User Sharing and OS Backups</h4>
@@ -422,7 +445,9 @@
             
             <div class="section">
                 <h3>6. User Rights</h3>
-                
+                <h4>Note for iOS Version 1.0</h4>
+                <p>On iOS, sharing of usage analytics and crash reports is also off by default, and each can be chosen in Settings. These choices are managed separately from advertising consent.</p>
+
                 <h4>Data Deletion</h4>
                 <ul>
                     <li>Uninstalling the App deletes data in the App's dedicated storage on your device</li>
@@ -433,6 +458,7 @@
                 <h4>Advertising Settings and Consent</h4>
                 <ul>
                     <li>Android settings provide controls such as resetting or deleting your advertising ID. Available options and steps vary by device and OS version</li>
+                    <li>On iOS, after an explanation about ads, the App may ask for Apple's permission to track. You can use every feature of the App without allowing it. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking</li>
                     <li>The App uses Google's User Messaging Platform (UMP) to check advertising consent and determine whether ads can be requested</li>
                     <li>Advertising consent and advertising ID settings are separate from controls for stopping Firebase Crashlytics collection. The App does not include a mechanism that stops Crashlytics collection in response to advertising choices. Analytics data handling varies depending on service settings and consent status</li>
                 </ul>
