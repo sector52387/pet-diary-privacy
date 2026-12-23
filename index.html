@@ -379,7 +379,7 @@
         <!-- Header -->
         <div class="header">
             <div class="logo">🐾</div>
-            <h1 data-ja="いぬは Products" data-en="いぬは Products">いぬは Products</h1>
+            <h1 data-ja="いぬは Products" data-en="INUHA Products">いぬは Products</h1>
             <p class="tagline" data-ja="ペットとの毎日をもっと楽しく" data-en="Making everyday life with pets more enjoyable">ペットとの毎日をもっと楽しく</p>
             <p class="description" data-ja="ペットオーナーのための便利で使いやすいアプリを開発しています。" data-en="We develop convenient and user-friendly apps for pet owners.">
                 ペットオーナーのための便利で使いやすいアプリを開発しています。
@@ -467,7 +467,7 @@
                 <span style="color: #DDD;">|</span>
                 <a href="terms.html" class="footer-link" data-ja="利用規約" data-en="Terms of Service">利用規約</a>
             </div>
-            <p>© 2026 いぬは Products. All rights reserved.</p>
+            <p data-ja="© 2026 いぬは Products. All rights reserved." data-en="© 2026 INUHA Products. All rights reserved.">© 2026 いぬは Products. All rights reserved.</p>
             <p style="margin-top: 10px; font-size: 0.8em; color: #BBB;">
                 Made with <span style="color: #FF6B9D;">❤️</span> for pet lovers
             </p>
@@ -479,6 +479,8 @@
         
         function setLanguage(lang) {
             currentLang = lang;
+            document.documentElement.lang = lang;
+            document.title = lang === 'ja' ? 'いぬは Products - ペットアプリ開発者' : 'INUHA Products - Pet App Developer';
             
             // Update button states
             document.querySelectorAll('.lang-btn').forEach(btn => {
